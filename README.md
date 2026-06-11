@@ -1,8 +1,9 @@
 # IPRout Examples
 
-Official examples for the IPRout GeoIP and ASN API.
+Official code examples for integrating with the IPRout GeoIP and ASN API.
 
 IPRout provides developer-friendly IP intelligence including:
+
 
 - GeoIP lookup
 - ASN lookup
